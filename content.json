@@ -1,0 +1,81 @@
+{
+  "notices": [
+    {
+      "title": "নতুন ব্যাচে ভর্তি চলছে",
+      "date": "২০ ডিসেম্বর ২০২৬"
+    },
+    {
+      "title": "সাপ্তাহিক মডেল টেস্ট",
+      "date": "১৮ ডিসেম্বর ২০২৬"
+    }
+  ],
+  "routine": [
+    {
+      "course": "পলিটেকনিক ভর্তি প্রস্তুতি",
+      "days": "রবি, মঙ্গল, বৃহস্পতি",
+      "time": "বিকাল ৪:০০–৫:০০",
+      "subject": "গণিত ও বিজ্ঞান"
+    },
+    {
+      "course": "পলিটেকনিক একাডেমিক কোর্স",
+      "days": "শনি, সোম, বুধ",
+      "time": "বিকাল ৩:০০–৪:০০",
+      "subject": "সেমিস্টারভিত্তিক বিষয়"
+    },
+    {
+      "course": "ডুয়েট",
+      "days": "শনি, সোম, বুধ",
+      "time": "বিকাল ৫:০০–৬:৩০",
+      "subject": "টেকনিক্যাল বিষয়"
+    },
+    {
+      "course": "জব প্রস্তুতি",
+      "days": "শুক্র",
+      "time": "সকাল ১০:০০–১২:০০",
+      "subject": "মডেল টেস্ট"
+    }
+  ],
+  "pdfs": [],
+  "questions": [
+    {
+      "q": "২৪০-এর ২৫% কত?",
+      "options": [
+        "৫০",
+        "৬০",
+        "৭০",
+        "৮০"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "বৈদ্যুতিক ক্ষমতার SI একক কোনটি?",
+      "options": [
+        "জুল",
+        "ওয়াট",
+        "ভোল্ট",
+        "অ্যাম্পিয়ার"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "pH = ৭ হলে দ্রবণটি কেমন?",
+      "options": [
+        "অম্লীয়",
+        "ক্ষারীয়",
+        "নিরপেক্ষ",
+        "কোনোটিই নয়"
+      ],
+      "answer": 2
+    }
+  ],
+  "social": {
+    "facebook_profile": "https://web.facebook.com/me/",
+    "facebook_page": "https://web.facebook.com/professional_dashboard/?_rdc=1&_rdr#",
+    "youtube": "http://www.youtube.com/@Engr.nazmussakib"
+  },
+  "creator": {
+    "name": "Engr. Nazmus Sakib",
+    "qualification": "B.Sc. in Mechanical Engineering",
+    "institution": "DUET"
+  }
+}

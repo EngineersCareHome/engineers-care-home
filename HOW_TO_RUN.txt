@@ -1,0 +1,73 @@
+ECH WEBSITE — চালু করার সহজ নিয়ম
+
+এই ফোল্ডারে থাকা ফাইল:
+1. index.html — মূল ওয়েবসাইট
+2. admin.html — কন্টেন্ট এডমিন প্যানেল
+3. content.json — নোটিশ, রুটিন, PDF ও MCQ ডেটা
+4. ech-logo.jpg — আপনার দেওয়া কভার থেকে কাটা আসল ECH লোগো
+
+নিজের কম্পিউটারে পরীক্ষা:
+- সব ফাইল একই ফোল্ডারে রাখুন।
+- index.html ফাইলে ডাবল ক্লিক করুন। ওয়েবসাইট খুলবে।
+- অনলাইন ডেটা লোডিংয়ের জন্য স্থানীয় সার্ভার/হোস্টিং ব্যবহার করা ভালো।
+
+ফ্রি অনলাইনে চালু করতে GitHub Pages:
+1. github.com এ অ্যাকাউন্ট খুলে Sign in করুন।
+2. New repository চাপুন, নাম দিন engineers-care-home, Public নির্বাচন করে Create repository।
+3. Add file > Upload files থেকে এই ফোল্ডারের চারটি ফাইল আপলোড করে Commit changes।
+4. Settings > Pages > Build and deployment-এ Deploy from a branch নির্বাচন করুন।
+5. Branch: main এবং Folder: /(root) নির্বাচন করে Save।
+6. কিছুক্ষণ পর GitHub একটি ফ্রি ওয়েব ঠিকানা দেবে: https://আপনার-ইউজারনেম.github.io/engineers-care-home/
+7. Admin Panel: ওয়েবসাইটের শেষে /admin.html লিখুন। প্রাথমিক পাসকোড ECH2026।
+
+Admin Panel ব্যবহার:
+- নোটিশ, রুটিন, PDF লিংক ও MCQ যোগ/মুছুন।
+- content.json ডাউনলোড করুন।
+- GitHub-এ আগের content.json ফাইলের জায়গায় নতুনটি আপলোড করে Commit changes দিন।
+- পরিবর্তন সবার সাইটে দেখা যাবে।
+
+গুরুত্বপূর্ণ সীমাবদ্ধতা:
+- Admin panel-এর পাসকোড ব্রাউজারে থাকা JavaScript-এ; এটি secure authentication নয়।
+- ভর্তি ফর্ম আপাতত আবেদনপত্র preview/print করে; server-এ জমা নেয় না।
+- MCQ স্কোর শিক্ষার্থীর ব্রাউজারেই হিসাব হয়; কেন্দ্রীয় ফলাফল সংরক্ষণ করে না।
+- অনলাইন ভর্তি সংরক্ষণ, নিরাপদ Admin Login, শিক্ষার্থীর ডাটাবেজ, অনলাইন পেমেন্ট/বই অর্ডার চালুর জন্য Google Forms/Sheets, Firebase/Supabase বা অন্য backend যুক্ত করতে হবে।
+- বই বিক্রির আইকন ও Coming Soon বিভাগ রাখা হয়েছে; বইয়ের ছবি/দাম/অর্ডার ফিচার পরে যুক্ত করা যাবে।
+
+নতুন আপডেট:
+- মূল মেনুতে Books, DUET Question Bank ও Job Question Bank আইকন যুক্ত হয়েছে।
+- ওয়েবসাইট নির্মাতা: Engr. Nazmus Sakib; B.Sc. in Mechanical Engineering; DUET।
+- Admin Panel-এ Facebook Profile, Facebook Page ও YouTube URL যোগ করার ঘর আছে।
+- সোশ্যাল লিংক যোগ করে content.json ডাউনলোড করুন, এরপর GitHub-এ content.json প্রতিস্থাপন করুন।
+- আপনার আসল সোশ্যাল URL না দেওয়া পর্যন্ত বাটনগুলো সাইটে দেখাবে না।
+
+
+সোশ্যাল মিডিয়া লিংক (প্রাথমিকভাবে দেওয়া):
+- Facebook Profile: https://web.facebook.com/me/
+- Facebook Page: https://web.facebook.com/professional_dashboard/?_rdc=1&_rdr#
+- YouTube: http://www.youtube.com/@Engr.nazmussakib
+নোট: Facebook-এর /me/ এবং professional_dashboard লিংকগুলো লগইন করা মালিকের জন্য হতে পারে। সবার জন্য সঠিকভাবে দেখাতে পরবর্তীতে আপনার Public Profile ও Public Page-এর shareable URL ব্যবহার করুন।
+
+
+আরও নতুন ফিচার:
+- Visitor counter: সাইট অনলাইনে প্রকাশিত হলে hits.sh দিয়ে domain-based visitor counter দেখাবে।
+- Like: বর্তমান সংস্করণে Like count একই ব্রাউজারে localStorage-এ থাকে; সব দর্শকের সম্মিলিত Like count নয়।
+- Facebook Follow ও YouTube Subscribe বাটন: আপনার social links থেকে খোলে।
+- Comments: বর্তমান সংস্করণে কমেন্ট একই ব্রাউজারে থাকে; সকল দর্শকের পাবলিক কমেন্টের জন্য Giscus/GitHub Discussions বা Firebase/Supabase backend সংযোগ প্রয়োজন।
+- Book Shop: বই অর্ডার/বুকিং ফর্ম WhatsApp নম্বর 01334-108616-এ অর্ডারের বার্তা তৈরি করে পাঠায়।
+- ব্র্যান্ড নাম চার রঙে সাজানো হয়েছে; DUET টাইল লাল রঙে হাইলাইট করা হয়েছে।
+
+সতর্কতা:
+- অর্ডার WhatsApp-এ পাঠানোর আগে গ্রাহককে WhatsApp-এ লগইন থাকতে হবে।
+- বইয়ের দাম, স্টক ও ডেলিভারি চার্জ এখনো নির্দিষ্ট করা হয়নি; Admin/Owner-এর সঙ্গে WhatsApp-এ নিশ্চিত করতে হবে।
+- সার্বজনীন Like/Comment ও নিরাপদ অর্ডার ডেটাবেজের জন্য পরবর্তী ধাপে backend integration আবশ্যক।
+
+
+সর্বশেষ সংস্করণে:
+- ECH নামের চার-রঙা লেখাটি আরও স্পষ্ট ও পরিষ্কার করা হয়েছে; gradient text বাদ দেওয়া হয়েছে।
+- শিক্ষার্থী রেজিস্ট্রেশন/লগইন UI এবং অর্ডার ট্র্যাকিং UI যোগ হয়েছে।
+- পেমেন্ট তথ্যের জায়গা যোগ হয়েছে; প্রকৃত bKash/Nagad/payment gateway credentials না থাকায় কোনো পেমেন্ট নেওয়া হচ্ছে না।
+- অ্যাকাউন্ট ফর্মটি কেবল ডেমো: তথ্য একই ব্রাউজারের localStorage-এ থাকে; এটি নিরাপদ বা বাস্তব অনলাইন অ্যাকাউন্ট নয়।
+- অর্ডার ট্র্যাকিংও UI ডেমো; প্রকৃত ট্র্যাকিংয়ের জন্য সার্ভার ও ডেটাবেজ প্রয়োজন।
+
+Production-ready করতে পরের ধাপ:
+Firebase Authentication + Firestore (অ্যাকাউন্ট, অর্ডার ও ট্র্যাকিং) এবং অনুমোদিত payment gateway merchant integration লাগবে। গোপন API key কখনো HTML/JavaScript ফাইলে রাখবেন না।
